@@ -1,3 +1,5 @@
+-- SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- Modèles d'actions partagés par tous les profils et tous les appareils.
 -- À exécuter après 0001 à 0005.
 

@@ -1,3 +1,5 @@
+-- SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- Schéma partagé : un seul compte d'accès, des profils déclaratifs.
 -- Tous les utilisateurs authentifiés voient et modifient toutes les données.
 

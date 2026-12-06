@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { createClient } from 'npm:@supabase/supabase-js@2.105.0'
 import webpush from 'npm:web-push@3.6.7'
 

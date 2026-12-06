@@ -1,3 +1,5 @@
+-- SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+-- SPDX-License-Identifier: AGPL-3.0-only
 -- Fonctionnalités 0.6 : affectation, rappels avancés, pièces jointes, coûts, garanties, corbeille.
 -- À exécuter après 0001 à 0004.
 
