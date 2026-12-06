@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { strFromU8, strToU8, unzipSync, zipSync } from 'fflate'
 import { db, saveActionMute, saveLocal, saveMute } from './db'
 import { getAttachmentBlob } from './attachments'

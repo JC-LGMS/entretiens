@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { existsSync, mkdirSync, readFileSync, writeFileSync, chmodSync, rmSync } from 'node:fs'
 
 if (!existsSync('.git')) process.exit(0)

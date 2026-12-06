@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { db, tableFor, CONFLICT_TARGET } from './db'
 import { uploadPendingAttachments } from './attachments'
 import { uploadPendingPhotos } from './photos'

@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 export type Kind = 'equipement' | 'plante' | 'administratif'
 export type IntervalUnit = 'day' | 'week' | 'month' | 'year'
 

@@ -1,5 +1,12 @@
 [
   {
+    "version": "0.16.0",
+    "date": "2026-12-06",
+    "changes": [
+      "Licence AGPL-3.0-only, en-têtes SPDX, LICENSING et CONTRIBUTING"
+    ]
+  },
+  {
     "version": "0.15.0",
     "date": "2026-11-22",
     "changes": [

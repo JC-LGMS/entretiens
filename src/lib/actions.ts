@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { db, saveLocal, softDelete } from './db'
 import { addInterval, nextAnnualDue, todayISO } from './dates'
 import type { ActionRow, LogRow } from './types'

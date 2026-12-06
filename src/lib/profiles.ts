@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { db, saveActionMute, saveLocal, saveMute } from './db'
 import { cleanProfileName, normalizeProfileName } from './profile-name'
 import { app } from './state.svelte'

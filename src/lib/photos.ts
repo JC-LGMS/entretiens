@@ -1,3 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Jean-Cyril Poiraud <jclgms@gmail.com>
+// SPDX-License-Identifier: AGPL-3.0-only
 import { supabase } from './supabase'
 import { db, saveLocal } from './db'
 import type { EntityRow } from './types'

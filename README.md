@@ -304,3 +304,23 @@ La procédure de restauration complète est dans [`docs/backup-restore.md`](docs
 - Les pièces jointes volumineuses sont compressées pour les images mais les PDF ne le sont pas.
 - Un projet Supabase gratuit peut être mis en pause après une longue inactivité.
 - Safari peut évincer IndexedDB ; une PWA installée et `navigator.storage.persist()` réduisent le risque sans l'éliminer.
+
+## Licence
+
+Copyright © 2026 Jean-Cyril Poiraud.
+
+Ce projet est distribué sous **GNU Affero General Public License v3.0, et rien
+d'autre** — `AGPL-3.0-only`, pas « ou toute version ultérieure » (texte complet
+dans [`LICENSE`](LICENSE)) : usage, modification et redistribution libres, à
+condition de conserver les mentions de copyright et de mettre à disposition le
+code source correspondant — y compris quand l'application est proposée en
+service réseau (article 13 de la licence).
+
+Le code source est celui de ce dépôt.
+
+Un **usage commercial sans les obligations de l'AGPL** (intégration dans un
+produit fermé, service en ligne sans publication des sources) demande une
+**licence commerciale**, délivrée sur demande : voir [`LICENSING.md`](LICENSING.md).
+
+Les contributions sont bienvenues sous AGPL-3.0, avec des commits signés
+(`git commit -s`, DCO 1.1) : voir [`CONTRIBUTING.md`](CONTRIBUTING.md).
